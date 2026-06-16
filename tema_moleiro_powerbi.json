@@ -1,0 +1,54 @@
+{
+  "name": "Mundial 2026 - Moleiro",
+  "dataColors": [
+    "#185FA5", "#D85A30", "#85B7EB", "#1D9E75",
+    "#BA7517", "#534AB7", "#888780", "#042C53"
+  ],
+  "foreground": "#2C2C2A",
+  "foregroundNeutralSecondary": "#5F5E5A",
+  "foregroundNeutralTertiary": "#888780",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F1EFE8",
+  "backgroundNeutral": "#D3D1C7",
+  "tableAccent": "#185FA5",
+  "good": "#1D9E75",
+  "neutral": "#BA7517",
+  "bad": "#E24B4A",
+  "maximum": "#185FA5",
+  "minimum": "#E6F1FB",
+  "hyperlink": "#185FA5",
+  "visitedHyperlink": "#534AB7",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#2C2C2A" },
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#2C2C2A" },
+    "header": { "fontFace": "Segoe UI", "fontSize": 12, "color": "#5F5E5A" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 11, "color": "#5F5E5A" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "title": [{
+          "fontColor": { "solid": { "color": "#2C2C2A" } },
+          "fontFamily": "Segoe UI Semibold",
+          "fontSize": 13,
+          "alignment": "left"
+        }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#185FA5" } }, "fontSize": 30, "fontFamily": "Segoe UI Semibold" }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#5F5E5A" } }, "fontSize": 11 }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "valueAxis": [{ "gridlineColor": { "solid": { "color": "#E8E6DF" } }, "gridlineStyle": "dotted" }],
+        "categoryAxis": [{ "showAxisTitle": false }]
+      }
+    }
+  }
+}
